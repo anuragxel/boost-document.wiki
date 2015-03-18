@@ -135,6 +135,15 @@ Microsoft Office Functionality
 
 The Functions themselves will require calls to API of OpenOffice/LibreOffice and Microsoft Office. One of the big challenges would be to ensure that the code runs on both Windows and Linux, with either Microsoft Office or OpenOffice (on Windows) and with OpenOffice on Linux, on both 32bit or 64bit machines, depending on the discussion with the mentor.
 
+### Row and Column Transforms 
+
+Providing iterators for rows and columns would make spreadsheet document manipulations very easy in C++.
+
+      document d = ...;
+      row r = d.row(0);
+      for(cell& c : d.row(0)) { /*do something*/ }
+      for(cell& c : d.column (0)) { /*do something*/ }
+
 # Proposed Milestones and Schedule
 
 ## Pre Project Phase
