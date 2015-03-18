@@ -173,10 +173,10 @@ Note: The "code" and declaration that I provide as example is C++ like psuedocod
 
 ## Pre Project Phase
 
-* 27th March
+* **27th March**
 * * Submit the final draft of proposal.
 
-* 28th March - 17th April
+* **28th March - 17th April**
 
   * Go through C++ generic and template programming paradigm resources. I’m familiar with them already but it is better to revise them first.
 
@@ -184,10 +184,10 @@ Note: The "code" and declaration that I provide as example is C++ like psuedocod
 
   * Discuss and Perform other Tasks as discussed with my mentor needed to get me up to speed before starting the actual project. Note: The tasks that I have mentioned are generic and would help me in the longer run even if I am not selected.
 
-* 18th April - 7th May
+* **18th April - 7th May**
   * I have my End Semester Examinations the week after 18th, Hence I would be committed to that.
 
-* 10th May- 25th May
+* **10th May- 25th May**
   * Go through the OpenOffice documentation (The LibreOffice documentation points to OpenOffice most of the times, and both use StarOffice backend, hence) and learn the use of SAL and CPPUHelper. I already have a brief idea of these but a thorough outlook would be good. Go through the major differences occurring between 
 
   * Similarly, Go through the Microsoft Office Documentation (if any) for the Office API usage. 
@@ -229,7 +229,7 @@ I’m not mentioning the testing and the documentation explicitly, however testi
 
   * Adding Macro Execution support to Both Excel and OpenOffice corresponding to their supported scripting language.
 
-* Week-11 -- Week 12
+* **Week-11 -- Week 12**
 
   * I believe I would have complete all the requirements of the project by now, Code Cleanup would be the main priority.
 
