@@ -113,7 +113,7 @@ To unify APIs of different Office suits and provide a clear header only library 
 ## Major Points:
 * The header only library must allow to create object instances of Excel/LibreOffice Calc/OpenOffice Calc Documents and manipulate the documents.
 * The library will be platform compatible (ie. work on both Linux and Windows) and should work if one of the dependencies are satisfied ie. either Libreoffice/OpenOffice or Microsoft Office.
-* The user must be able to do basic tasks such as creating a new document at the given path, opening the document instance, export the document instance to various file formats. I intend to support atleast PDF, CSV and XML. Optionally: Functionality Support for Writer/Word and Impress/Powerpoint also. _The Libreoffice/OpenOffice API code is already functional in this manner in the prototype I have written._
+* The user must be able to do basic tasks such as creating a new document at the given path, opening the document instance, export the document instance to various file formats. I intend to support atleast PDF, CSV and XML. **Optional:** Functionality Support for Writer/Word and Impress/Powerpoint also. _The Libreoffice/OpenOffice API code is already functional in this manner in the prototype I have written._
 * The user must be able to get the corresponding sheet of a spreadsheet document. Every sheet would have associated functions to access the cells and manipulate the cells.
 * Cell Manipulation Functions would include Row and Column Iterators which naturally integrate with the C++ programming paradigm.
 * Adding Macro Execution Support on the spreadsheet for both OpenOffice/LibreOffice and Microsoft Excel respectively.
