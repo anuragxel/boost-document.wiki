@@ -116,8 +116,9 @@ To unify APIs of different Office suits and provide a clear header only library 
 * The user must be able to do basic tasks such as creating a new document at the given path, opening the document instance, export the document instance to various file formats. I intend to support atleast PDF, CSV and XML. Optionally: Functionality Support for Writer/Word and Impress/Powerpoint also. _The Libreoffice/OpenOffice API code is already functional in this manner in the prototype I have written._
 * The user must be able to get the corresponding sheet of a spreadsheet document. Every sheet would have associated functions to access the cells and manipulate the cells.
 * Cell Manipulation Functions would include Row and Column Iterators which naturally integrate with the C++ programming paradigm.
-* Adding support to change the format from LibreOffice/OpenOffice Calc spreadsheet ( .ods ) to Excel file format ( .xls/.xlsx whichever the OpenOffice API  supports).
 * Adding Macro Execution Support on the spreadsheet for both OpenOffice/LibreOffice and Microsoft Excel respectively.
+* Adding support to draw charts using the data ranges and labels, namely, Pie-Charts and Bar-Charts.
+* **Optional:** Adding support to change the format from LibreOffice/OpenOffice Calc spreadsheet ( .ods ) to Excel file format ( .xls/.xlsx whichever the OpenOffice API  supports).
 
 ## Requirement of the Project
 
@@ -154,12 +155,9 @@ The Functions themselves will require calls to API of OpenOffice/LibreOffice and
 
 * **10th May- 25th May**
   * Go through the OpenOffice documentation (The LibreOffice documentation points to OpenOffice most of the times, and both use StarOffice backend, hence) and learn the use of SAL and CPPUHelper. I already have a brief idea of these but a thorough outlook would be good. Go through the major differences occurring between 
-
   * Similarly, Go through the Microsoft Office Documentation (if any) for the Office API usage. 
-
-  * Explore the Possibility of format change from Microsoft Excel to Open Office using the Microsoft Excel API.
+  * Explore the Possibility of format change from Microsoft Excel to Open Office using the Microsoft Excel API. 
   * Make notes of the requisite classes and flows that need to be used, write small snippets of code if they seem to be useful.
-
   * Discuss about the concept and architecture of the project with the mentor. Also, learn the various standards that need to be followed while writing a library for Boost. Discuss about the methods of implementation specified in this proposal.
 
 ## Project Phase
