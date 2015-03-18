@@ -115,11 +115,9 @@ To unify APIs of different Office suits and provide a clear header only library 
 * The library will be platform compatible (ie. work on both Linux and Windows) and should work if one of the dependencies are satisfied ie. either Libreoffice/OpenOffice or Microsoft Office.
 * The user must be able to do basic tasks such as creating a new document at the given path, opening the document instance, export the document instance to various file formats. I intend to support atleast PDF, CSV and XML. Optionally: Functionality Support for Writer/Word and Impress/Powerpoint also. _The Libreoffice/OpenOffice API code is already functional in this manner in the prototype I have written._
 * The user must be able to get the corresponding sheet of a spreadsheet document. Every sheet would have associated functions to access the cells and manipulate the cells.
-* Cell Manipulation Functions would include Row and Column Transforms akin to  List Map and Reduce.
-Sheet will also include functions to extract data out of the cell ranges and support for a List (column/row) Filter.
+* Cell Manipulation Functions would include Row and Column Transforms akin to  List Map and Reduce. (Elaborated in the Implementation Details). Sheet will also include functions to extract data out of the cell ranges and support for a List (column/row) Filter.
 * Adding support to change the format from LibreOffice/OpenOffice Calc spreadsheet ( .ods ) to Excel file format ( .xls/.xlsx whichever the OpenOffice API  supports).
-
-* Adding Macro Execution Support on the spreadsheet for both OpenOffice/LibreOffice and Microsoft Excel.
+* Adding Macro Execution Support on the spreadsheet for both OpenOffice/LibreOffice and Microsoft Excel respectively.
 
 ## Requirement of the Project
 
@@ -135,6 +133,30 @@ OpenOffice/LibreOffice Functionality
 Microsoft Office Functionality
 
 The Functions themselves will require calls to API of OpenOffice/LibreOffice and Microsoft Office. One of the big challenges would be to ensure that the code runs on both Windows and Linux, with either Microsoft Office or OpenOffice (on Windows) and with OpenOffice on Linux, on both 32bit or 64bit machines, depending on the discussion with the mentor.
+
+Row and Column Transformations
+
+Note: The "code" and declaration that I provide as example is C++ like psuedocode and is only for explanatory purposes.
+ 
+1. void map( sheet_pointer, bool is_row, int row_number, int range_start, int range_end, function *function)
+
+   That is, for the row (column if is_row is false) elements in the range, operate function on them. function takes one parameter
+        Eg.
+           int multiply_by_two(a) { return a*2; }
+           document.map(shhet_pointer, true, 0, 0, 10, multiply_by_two);
+
+2.  int reduce(sheet_pointer, bool is_row, int row_number, int range_start, int range_end, function *accumulator)
+    That is, for the row (column if is_row is false) elements in the range, take two elements at a time, operate function accumulator on
+them to arrive at something, which is returned.
+        Eg.
+             int sum(int a,int b) { return a+b; }
+             tsum = document.reduce(sheet_pointer, true, 0, 0, 10, sum); 
+ 
+3. vector<int> filter(sheet_ptr, bool is_row, int row_number, int range_start, int range_end, function *filterer)
+    Append the elements in vector being returned given that filterer returns true for that element for the given range.
+           Eg,
+                bool greater_than(int a) { if ( a > 10) { return true; } return false; }
+                vec = document.filter(sp, true, 0, 0, 10, greater_than);
 
 # Proposed Milestones and Schedule
 
