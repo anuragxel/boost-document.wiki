@@ -1,4 +1,4 @@
-Google Summer of Code 2015 Proposal for Boost Document Library Development
+Proposal for Boost Document Library Development
 --------------------------------------------------------------------------
 
 # Personal Details
