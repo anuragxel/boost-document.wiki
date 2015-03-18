@@ -153,7 +153,7 @@ Note: The "code" and declaration that I provide as example is C++ like psuedocod
 
             int reduce(sheet_pointer, bool is_row, int row_number, int range_start, int range_end, function *accumulator)
 
-    That is, for the row (column if is_row is false) elements in the range, take two elements at a time, operate function accumulator on them to arrive at something, which is returned.
+    That is, for the row (column if is_row is false) elements in the range, the accumulator function takes two elements at a time, operate on the row/column to arrive at something, which is returned.
 
         Eg.
              int sum(int a,int b) { return a+b; }
