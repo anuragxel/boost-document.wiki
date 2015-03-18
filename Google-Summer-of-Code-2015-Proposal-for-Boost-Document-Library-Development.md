@@ -138,7 +138,9 @@ The Functions themselves will require calls to API of OpenOffice/LibreOffice and
 
 Note: The "code" and declaration that I provide as example is C++ like psuedocode and is only for explanatory purposes.
  
-1. void map( sheet_pointer, bool is_row, int row_number, int range_start, int range_end, function *function)
+1. Map Elements of a row/column
+
+           void map( sheet_pointer, bool is_row, int row_number, int range_start, int range_end, function *function)
 
    That is, for the row (column if is_row is false) elements in the range, operate function on them. function takes one parameter.
 
@@ -147,14 +149,20 @@ Note: The "code" and declaration that I provide as example is C++ like psuedocod
            document.map(shhet_pointer, true, 0, 0, 10, multiply_by_two);
 
 
-2.  int reduce(sheet_pointer, bool is_row, int row_number, int range_start, int range_end, function *accumulator)
+2. Reduce Elements of a row/column to one element. 
+
+            int reduce(sheet_pointer, bool is_row, int row_number, int range_start, int range_end, function *accumulator)
+
     That is, for the row (column if is_row is false) elements in the range, take two elements at a time, operate function accumulator on them to arrive at something, which is returned.
 
         Eg.
              int sum(int a,int b) { return a+b; }
              tsum = document.reduce(sheet_pointer, true, 0, 0, 10, sum); 
  
-3. vector<int> filter(sheet_ptr, bool is_row, int row_number, int range_start, int range_end, function *filterer)
+3. Get Filtered values from a row/column 
+
+           vector<int> filter(sheet_ptr, bool is_row, int row_number, int range_start, int range_end, function *filterer)
+
     Append the elements in vector being returned given that filterer returns true for that element for the given range.
 
            Eg.
