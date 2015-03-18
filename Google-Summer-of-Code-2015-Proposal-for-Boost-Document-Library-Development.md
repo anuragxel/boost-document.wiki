@@ -117,8 +117,9 @@ To unify APIs of different Office suits and provide a clear header only library 
 * The user must be able to get the corresponding sheet of a spreadsheet document. Every sheet would have associated functions to access the cells and manipulate the cells.
 * Cell Manipulation Functions would include Row and Column Transforms akin to  List Map and Reduce.
 Sheet will also include functions to extract data out of the cell ranges and support for a List (column/row) Filter.
-* Adding support to change the format from LibreOffice/OpenOffice Calc spreadsheet ( .ods ) to Excel file format ( .xls/.xlsx whichever the OpenOffice API  supports). Support from Excel to OpenOffice/LibreOffice formats.
-* Adding Macro Execution Support on the spreadsheet for both OpenOffice/LibreOffice and Microsoft Excel. Optionally: The OpenOffice/LibreOffice macros are similar but are not interoperable, possibly find a way to make them compatible.
+* Adding support to change the format from LibreOffice/OpenOffice Calc spreadsheet ( .ods ) to Excel file format ( .xls/.xlsx whichever the OpenOffice API  supports).
+
+* Adding Macro Execution Support on the spreadsheet for both OpenOffice/LibreOffice and Microsoft Excel.
 
 ## Requirement of the Project
 
@@ -189,7 +190,7 @@ I’m not mentioning the testing and the documentation explicitly, however testi
 
 * **Week-7 -- Week-8**
 
-  * Adding format support to convert From Open Office Format to Excel formats and vice versa. 
+  * Adding format support to convert From Open Office Format to Excel formats. 
 
 * **Week-9 -- Week-10**
 
