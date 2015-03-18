@@ -134,7 +134,7 @@ Microsoft Office Functionality
 
 The Functions themselves will require calls to API of OpenOffice/LibreOffice and Microsoft Office. One of the big challenges would be to ensure that the code runs on both Windows and Linux, with either Microsoft Office or OpenOffice (on Windows) and with OpenOffice on Linux, on both 32bit or 64bit machines, depending on the discussion with the mentor.
 
-Row and Column Transformations
+### Row and Column Transformations
 
 Note: The "code" and declaration that I provide as example is C++ like psuedocode and is only for explanatory purposes.
  
