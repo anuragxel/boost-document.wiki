@@ -140,68 +140,66 @@ The Functions themselves will require calls to API of OpenOffice/LibreOffice and
 ## Pre Project Phase
 
 * 27th March
-Submit the final draft of proposal.
+* * Submit the final draft of proposal.
 
 * 28th March - 17th April
 
-Go through C++ generic and template programming paradigm resources. I’m familiar with them already but it is better to revise them first.
+* * Go through C++ generic and template programming paradigm resources. I’m familiar with them already but it is better to revise them first.
 
-Get familiar with doxygen or some other documentation tool (after discussion with mentor) and use it on the prototype developed to gain an understanding.
+* * Get familiar with doxygen or some other documentation tool (after discussion with mentor) and use it on the prototype developed to gain an understanding.
 
-Discuss and Perform other Tasks as discussed with my mentor needed to get me up to speed before starting the actual project.
-
-Note: The tasks that I have mentioned are generic and would help me in the longer run even if I am not selected.
+* * Discuss and Perform other Tasks as discussed with my mentor needed to get me up to speed before starting the actual project. Note: The tasks that I have mentioned are generic and would help me in the longer run even if I am not selected.
 
 * 18th April - 7th May
-I have my End Semester Examinations the week after 18th, Hence I would be committed to that.
+* * I have my End Semester Examinations the week after 18th, Hence I would be committed to that.
 
 * 10th May- 25th May
-Go through the OpenOffice documentation (The LibreOffice documentation points to OpenOffice most of the times, and both use StarOffice backend, hence) and learn the use of SAL and CPPUHelper. I already have a brief idea of these but a thorough outlook would be good. Go through the major differences occurring between 
+* * Go through the OpenOffice documentation (The LibreOffice documentation points to OpenOffice most of the times, and both use StarOffice backend, hence) and learn the use of SAL and CPPUHelper. I already have a brief idea of these but a thorough outlook would be good. Go through the major differences occurring between 
 
-Similarly, Go through the Microsoft Office Documentation (if any) for the Office API usage. 
+* * Similarly, Go through the Microsoft Office Documentation (if any) for the Office API usage. 
 
-Explore the Possibility of format change from Microsoft Excel to Open Office using the Microsoft Excel API.
-Make notes of the requisite classes and flows that need to be used, write small snippets of code if they seem to be useful.
+* * Explore the Possibility of format change from Microsoft Excel to Open Office using the Microsoft Excel API.
+* * Make notes of the requisite classes and flows that need to be used, write small snippets of code if they seem to be useful.
 
-Discuss about the concept and architecture of the project with the mentor. Also, learn the various standards that need to be followed while writing a library for Boost. Discuss about the methods of implementation specified in this proposal.
+* * Discuss about the concept and architecture of the project with the mentor. Also, learn the various standards that need to be followed while writing a library for Boost. Discuss about the methods of implementation specified in this proposal.
 
 ## Project Phase
     
 I’m not mentioning the testing and the documentation explicitly, however testing for each module will be done for each functionality in the appropriate week, along with writing the documentation. 
   
-* Week-1 -- Week-2
+* **Week-1 -- Week-2**
 
-Extend prototype features to include compatibility for Excel API and extend format export support to the other formats as proposed for both OpenOffice and Microsoft Office.
+* * Extend prototype features to include compatibility for Excel API and extend format export support to the other formats as proposed for both OpenOffice and Microsoft Office.
 
-Learn how to write code which is compatible across all supported platforms, if any changes are needed to be made in the code as required. 
+* * Learn how to write code which is compatible across all supported platforms, if any changes are needed to be made in the code as required. 
 
-* Week-3 
+* **Week-3** 
 
-Extend functionality to provide the user with the sheet containing the cell, and methods to get and set the cells and the cell ranges.  
+* * Extend functionality to provide the user with the sheet containing the cell, and methods to get and set the cells and the cell ranges.  
 
-* Week-4 -- Week-5
+* **Week-4 -- Week-5**
 
-Extend Functionality to add support for manipulating rows and columns in the spreadsheet using Map and Reduce using the provided lambda functions.
+* * Extend Functionality to add support for manipulating rows and columns in the spreadsheet using Map and Reduce using the provided lambda functions.
 
-Also add Filter functionality to get the data from a specific data range given a lambda function to evaluate the data cell.
+* * Also add Filter functionality to get the data from a specific data range given a lambda function to evaluate the data cell.
 
-* Week-6
+* **Week-6**
 
-Review and Catch-Up week. If everything is going on as planned without roadblocks, try to accomplish the 1st Optional point given in the 3rd Major Point. 
+* * Review and Catch-Up week. If everything is going on as planned without roadblocks, try to accomplish the 1st Optional point given in the 3rd Major Point, ie. Implement Basic Document Usage for Word/Powerpoint as is for OpenOffice/LibreOffice.
 
-* Week-7 -- Week-8
+* **Week-7 -- Week-8**
 
-Adding format support to convert From Open Office Format to Excel formats and vice versa. 
+* * Adding format support to convert From Open Office Format to Excel formats and vice versa. 
 
-* Week-9 -- Week-10
+* **Week-9 -- Week-10**
 
-Adding Macro Execution support to Both Excel and OpenOffice corresponding to their supported scripting language.
+* * Adding Macro Execution support to Both Excel and OpenOffice corresponding to their supported scripting language.
 
 * Week-11 -- Week 12
 
-I believe I would have complete all the requirements of the project by now, Code Cleanup would be the main priority.
+* * I believe I would have complete all the requirements of the project by now, Code Cleanup would be the main priority.
 
-If I still have time left, complete the other Optional Parts or at least try to evaluate the possibility if it is feasible. 
+* * If I still have time left, complete the other Optional Parts or at least try to evaluate the possibility if it is feasible. 
 
 # Programming Competency
 
