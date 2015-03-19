@@ -119,7 +119,7 @@ To unify APIs of different Office suits and provide a library that is capable of
 * The user must be able to do basic tasks such as creating a new document at the given path, opening the document instance, export the document instance to various file formats. I intend to support atleast PDF, CSV and XML. **Optional:** Functionality Support for Writer/Word and Impress/Powerpoint also. _The Libreoffice/OpenOffice API code is already functional in this manner in the prototype I have written._
 * The user must be able to get the corresponding sheet of a spreadsheet document. Every sheet would have associated functions to access the cells and manipulate the cells.
 * Cell Manipulation Functions would include Row and Column Iterators which naturally integrate with the C++ programming paradigm.
-* Adding Macro Execution Support on the spreadsheet for both OpenOffice/LibreOffice and Microsoft Excel respectively.
+* Adding Simple Functions like SUM,AVERAGE,MAX,MIN,SUMPRODUCT support to Both Excel and OpenOffice. **Optional:** Adding Macro Execution Support on the spreadsheet for both OpenOffice/LibreOffice and Microsoft Excel respectively.
 * Adding support to draw charts using the data ranges and labels, namely, Pie-Charts and Bar-Charts.
 * **Optional:** Adding support to change the format from LibreOffice/OpenOffice Calc spreadsheet ( .ods ) to Excel file format ( .xls/.xlsx whichever the OpenOffice API  supports).
 
@@ -196,7 +196,7 @@ I’m not mentioning the testing and the documentation explicitly, however testi
 
 * **Week-7 -- Week-8**
 
-  *  Adding Macro Execution support to Both Excel and OpenOffice corresponding to their supported scripting language.
+  *  Adding Simple Functions like SUM,AVERAGE,MAX,MIN,SUMPRODUCT support to Both Excel and OpenOffice.
 
 * **Week-9 -- Week-10**
 
