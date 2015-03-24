@@ -75,7 +75,7 @@ The fact that Boost libraries reaches out to a lot of people in the programming 
 My primary interests in Programming lies in building applications, which can be used for academic or other free interests. The Document Library Development Project is a project that has a wide variety of applications, in different work environments. 
 
 I remember that once I had to work with Excel sheets regarding some data to be populated in a database, for a college portal. As there was no way I knew how to automate such a task directly, I had to convert it to CSV, use cut command to cut specific columns, then painfully write a python script to generate the SQL query. I believe that is the case at a lot of places. This is where Boost Document Library comes into picture.
-I think that I will learn a lot about software and particularly open source project development in general if I work on this project. Also, I wish to become a regular open source contributor at Boost and this seems to a very good way to start, considering the very good guidance of my mentor, Antony Polukhin.
+I think that I will learn a lot about software and particularly open source project development in general if I work on this project. Also, I wish to become a regular open source contributor at Boost and this seems to a very good way to start, considering the very good guidance of my mentor, Mr. Antony Polukhin.
 
 **Have you done any previous work in this area before or on similar projects?**
 
@@ -105,7 +105,7 @@ I normally use the vim (in guake terminal), gdb/ddd and sometimes sublime text i
 
 **What software documentation tool are you most familiar with (Doxygen, DocBook, Quickbook, etc.)?**
 
-I’m not familiar with any of these but I’m going to try to use Doxygen on the prototype I made (as it seems easy to use) so that I understand how to use it before starting the project.
+I’m not familiar with any of these but I’m going to try to use Doxygen on the prototype I made so that I understand how to use it before starting the project. With Antony's help, I have already made some strides in this regard.
 
 # Project Proposal
 
@@ -136,7 +136,9 @@ The project code base will be divided into two parts:
 OpenOffice/LibreOffice Functionality
 Microsoft Office Functionality
 
-The Functions themselves will require calls to API of OpenOffice/LibreOffice and Microsoft Office. One of the big challenges would be to ensure that the code runs on both Windows and Linux, with either Microsoft Office or OpenOffice (on Windows) and with OpenOffice on Linux, on both 32bit or 64bit machines, depending on the discussion with the mentor.
+The Functions themselves will require calls to API of OpenOffice/LibreOffice and Microsoft Office. One of the big challenges would be to ensure that the code runs on both Windows and Linux, with either Microsoft Office or OpenOffice (on Windows) and with OpenOffice on Linux, on both 32bit or 64bit machines, depending on the discussion with the mentor.There is a lot of boilerplate required before getting the API's themselves working, automate such tasks.
+
+There also needs to be a discussion on the amount of customization ability provided for functionalities such as export (which can have many options in the formatting, like tab separation instead of comma separation) and charts from data.
 
 ### Row and Column Transforms 
 
@@ -213,7 +215,7 @@ I’m not mentioning the testing and the documentation explicitly, however testi
 Please have a look at my code base for the prototype that I was asked to write at
 https://github.com/anuragxel/boost-generic-document-library
 
-The prototype works with  LibreOffice/OpenOffice as dependency and provides a document.hpp header, containing open_document(), close_document(), export_document() which exports to PDF and save_document() which can be used. Examples for usage and other tests are provided in test.cpp. Makefile may need to be appropriately edited depending on the directory structure. It is also required that OpenOffice/LibreOffice server is switched on.
+The prototype works with  LibreOffice/OpenOffice as dependency and provides a document.hpp header, containing open_document(), close_document(), export_document() which exports to PDF and CSV and save_document() which can be used. Examples for usage and other tests are provided in test.cpp. It is also required that OpenOffice/LibreOffice server is switched on.
  
 ### Other Smaller C++ Projects
 
